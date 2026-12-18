@@ -145,47 +145,95 @@ experiences:
 certifications:
   title: Certifications
   list:
-  - name: Golden Kubestronaut (Jul 2026)
+  - name: Golden Kubestronaut
     organization: CNCF / The Linux Foundation
+    start: Jul 2026
   - name: CNPE - Certified Cloud Native Platform Engineer
-    organization: CNCF / The Linux Foundation
+    organization: CNCF
+    start: Jul 2026
+    end: Jul 2028
+    credentialid: LF-jsqik34p83
   - name: CNPA - Certified Cloud Native Platform Engineering Associate
-    organization: CNCF / The Linux Foundation
-  - name: CKA - Certified Kubernetes Administrator
     organization: CNCF
-  - name: CKS - Certified Kubernetes Security Specialist
+    start: Jul 2026
+    end: Jul 2028
+    credentialid: LF-nh3azw16hi
+  - name: LFCS - Linux Foundation Certified System Administrator
+    organization: The Linux Foundation
+    start: Jun 2026
+    end: Jun 2028
+    credentialid: LF-jv7z8icg8x
+  - name: OTCA - OpenTelemetry Certified Associate
     organization: CNCF
-  - name: Kubernetes and Cloud Native Associate Exam (KCNA)
+    start: May 2026
+    end: May 2028
+    credentialid: LF-56pxawyita
+  - name: CCA - Cilium Certified Associate
+    organization: CNCF / Cilium
+    start: Apr 2026
+    end: Apr 2028
+    credentialid: LF-nqhtllu0j3
+  - name: KCA - Kyverno Certified Associate
     organization: CNCF
-  - name: Kubernetes and Cloud Native Security Associate Exam (KCSA)
+    start: Apr 2026
+    end: Apr 2028
+    credentialid: LF-053h9stws9
+  - name: CAPA - Certified Argo Project Associate
+    organization: CNCF / Argo
+    start: Mar 2026
+    end: Mar 2028
+    credentialid: LF-mnf15yeyd1
+  - name: CGOA - Certified GitOps Associate
+    organization: The Linux Foundation
+    start: Mar 2026
+    end: Mar 2028
+    credentialid: LF-469itvo9ar
+  - name: CBA - Certified Backstage Associate
+    organization: CNCF / Backstage
+    start: Feb 2026
+    end: Feb 2028
+    credentialid: LF-sc35jrtt7x
+  - name: PCA - Prometheus Certified Associate
+    organization: CNCF / Prometheus
+    start: Jan 2026
+    end: Jan 2028
+    credentialid: LF-bp4all7np5
+  - name: ICA - Istio Certified Associate
+    organization: CNCF / Istio
+    start: Dec 2025
+    end: Dec 2027
+    credentialid: LF-5dm7qshmip
+  - name: Kubestronaut
     organization: CNCF
   - name: CKAD - Certified Kubernetes Application Developer
     organization: CNCF
-  - name: Kubestronaut
+    start: Feb 2025
+    end: Feb 2027
+    credentialid: LF-llnvkyqnf0
+  - name: KCSA - Kubernetes and Cloud Native Security Associate
     organization: CNCF
-  - name: OTCA - OpenTelemetry Certified Associate
-    organization: CNCF / The Linux Foundation
-  - name: LFCS - Linux Foundation Certified Systems Administrator
-    organization: The Linux Foundation
-  - name: CCA - Cilium Certified Associate
-    organization: The Linux Foundation
-  - name: KCA - Kyverno Certified Associate
-    organization: The Linux Foundation
-  - name: CAPA - Certified Argo Project Associate
-    organization: The Linux Foundation
-  - name: CGOA - Certified GitOps Associate
-    organization: The Linux Foundation
-  - name: CBA - Certified Backstage Associate
-    organization: The Linux Foundation
-  - name: PCA - Prometheus Certified Associate
-    organization: The Linux Foundation
-  - name: ICA - Istio Certified Associate
-    organization: The Linux Foundation
+    start: Feb 2025
+    end: Feb 2027
+    credentialid: LF-vjcrp5czd4
+  - name: KCNA - Kubernetes and Cloud Native Associate
+    organization: CNCF
+    start: Jan 2025
+    end: Jan 2027
+    credentialid: LF-vzc5yndpci
+  - name: CKS - Certified Kubernetes Security Specialist
+    organization: CNCF
+    start: Aug 2024
+    end: Aug 2026
+    credentialid: LF-xpumqtkjt4
+  - name: CKA - Certified Kubernetes Administrator
+    organization: CNCF
+    start: Nov 2023
+    end: Nov 2026
+    credentialid: LF-w7ybrbprc7
   - name: AWS Certified SysOps Administrator - Associate
     organization: AWS
   - name: Red Hat Certified Engineer (RHCE 6 & 7)
     organization: Red Hat
-
 
 skills:
   title: Skills & Proficiency
